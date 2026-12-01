@@ -13,6 +13,11 @@ const noteSchema = new Schema(
       trim: true,
       default: '',
     },
+    userId: {
+      type: Schema.Types.ObjectId,
+      ref: 'User',
+      required: true,
+    },
     tag: {
       type: String,
       enum: TAGS,
