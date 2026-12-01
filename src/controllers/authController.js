@@ -127,7 +127,7 @@ export const requestResetEmail = async (req, res) => {
       html,
     });
   } catch (error) {
-    req.log.error({ err: error }, 'Failed to send reset email');
+    console.error('Failed to send reset email:', error.code, error.message);
     throw createHttpError(
       500,
       'Failed to send the email, please try again later.',
